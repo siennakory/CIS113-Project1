@@ -1,0 +1,106 @@
+body{
+    background-color: #003C80;
+}
+
+*{
+    cursor: url(cursor.png), pointer;
+}
+
+header{
+    background-color: #005AC2;
+    padding: 0.7rem;
+    color: #F0F5FF;
+    font-size: xx-large;
+    font-weight: bold;
+    font-family: "Calibri", sans-serif;
+    text-align: center;
+    margin-left: 20%;
+    margin-right: 20%;
+}
+
+hgroup{
+    text-align: center;
+    font-family: "Calibri", sans-serif;
+    background-color: #235F9F;
+    color: #C2DAFF;
+    margin: 0.3rem;
+}
+
+h1{
+    font-weight: bolder;
+    font-size: xx-large;
+    margin-bottom: 0rem;
+    padding-top: 0.2rem;
+}
+
+main{
+    align-content: center;
+    padding-left: 30%;
+    padding-right: 30%;
+    text-align: center;
+}
+
+ol, ul{
+    padding-left: 25%;
+    padding-right: 20%;
+    margin-top: 0.3rem;
+    font-size: large;
+    padding-bottom: 0.5rem;
+}
+
+h2{
+    font-weight: bold;
+    font-size: x-large;
+    font-family: "Calibri", sans-serif;
+    margin-bottom: 0rem;
+    padding-top: 0.5rem;
+}
+
+p{
+    font-family: serif;
+    font-size: large;
+    background-color: #235F9F;
+    color: #F0F5FF;
+    padding: 0.5rem;
+}
+
+section.pattern-list{
+    background-color: #005AC2;
+    margin-left: 30%;
+    margin-right: 30%;
+    color: #F0F5FF;
+}
+
+a{
+    color: #F0F5FF;
+}
+
+a:visited{
+    color: #91ECF2;
+}
+
+a:hover{
+    color: #91ECF2;
+}
+
+section.pattern{
+    background-color: #005AC2;
+    margin-left: 10%;
+    margin-right: 10%;
+    color: #D1E5FF;
+    padding-left: 0.2rem;
+    padding-right: 0.2rem;
+}
+
+.return-link{
+    background-color: #005AC2;
+}
+
+h3{
+    font-weight: bold;
+    font-size: large;
+    font-family: "Calibri", sans-serif;
+    margin-bottom: 0rem;
+    padding-top: 0.5rem;
+    margin-top: 0rem;
+}
